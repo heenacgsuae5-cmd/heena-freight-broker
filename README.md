@@ -125,7 +125,7 @@ The website uses a lightweight frontend approach focused on **speed, responsiven
 
 For freight inquiries, shipment requirements, or logistics coordination:
 
-📧 **heena­[cgsuae5@gmail.com](mailto:cgsuae5@gmail.com)**
+
 
 📍 **Dubai, United Arab Emirates**
 
